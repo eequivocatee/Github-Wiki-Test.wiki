@@ -1,1 +1,1 @@
-ok so it should be possible to link stuff
+ok so it should be possible to [link](https://github.com/eequivocatee/Github-Wiki-Test/wiki) stuff
